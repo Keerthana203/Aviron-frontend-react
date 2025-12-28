@@ -1,0 +1,39 @@
+.aboutSection {
+  padding: 80px 0;
+  background-color: #F9FAFB;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.sectionTitle {
+  font-size: 28px;
+  font-weight: 700;
+  color: #000000;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.aboutText {
+  font-size: 15px;
+  color: #555555;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sectionTitle {
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+  
+  .aboutText {
+    font-size: 14px;
+  }
+}

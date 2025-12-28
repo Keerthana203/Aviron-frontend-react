@@ -1,0 +1,278 @@
+.contactSection {
+  padding: 80px 0;
+  background-color: #FFFFFF;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.sectionTitle {
+  font-size: 28px;
+  font-weight: 700;
+  color: #000000;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.contactForm {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.formGroup {
+  margin-bottom: 20px;
+}
+
+.formGroup.fullWidth {
+  width: 100%;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.formGroup label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #1A1A1A;
+  margin-bottom: 8px;
+}
+
+.formGroup input,
+.formGroup textarea {
+  width: 100%;
+  padding: 14px 16px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  border: 1px solid #E5E5E5;
+  border-radius: 8px;
+  background-color: #FFFFFF;
+  transition: border-color 0.2s ease;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus {
+  outline: none;
+  border-color: #F8CC1B;
+}
+
+.formGroup textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.phoneInput {
+  display: flex;
+  align-items: center;
+  border: 1px solid #E5E5E5;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #FFFFFF;
+  transition: border-color 0.2s ease;
+}
+
+.phoneInput:focus-within {
+  border-color: #F8CC1B;
+}
+
+.formGroup.error .phoneInput {
+  border-color: #e74c3c;
+}
+
+.countryCode {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 12px;
+  background-color: #f8f8f8;
+  border-right: 1px solid #E5E5E5;
+}
+
+.flagIcon {
+  width: 24px;
+  height: 16px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.countryCode span {
+  font-size: 14px;
+  color: #1A1A1A;
+}
+
+.phoneInput input {
+  border: none;
+  border-radius: 0;
+  flex: 1;
+}
+
+.phoneInput input:focus {
+  outline: none;
+}
+
+.errorMessage {
+  display: block;
+  font-size: 12px;
+  color: #e74c3c;
+  margin-top: 5px;
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  text-align: center;
+}
+
+.btnPrimary {
+  background-color: #F8CC1B;
+  color: #000000;
+}
+
+.btnPrimary:hover {
+  background-color: #e6bb17;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(248, 204, 27, 0.4);
+}
+
+.btnSubmit {
+  margin-top: 10px;
+  width: 100%;
+}
+
+/* Success Modal */
+.successModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.successContent {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  text-align: center;
+  max-width: 400px;
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.successContent h3 {
+  margin: 20px 0 10px;
+  font-size: 24px;
+  color: #1A1A1A;
+}
+
+.successContent p {
+  font-size: 14px;
+  color: #555555;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sectionTitle {
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+  
+  .formRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .successContent {
+    padding: 30px;
+    margin: 0 20px;
+  }
+  
+  .successContent h3 {
+    font-size: 20px;
+  }
+}
+/* Dropdown styling */
+.formGroup select {
+  width: 100%;
+  padding: 14px 16px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  border: 1px solid #E5E5E5;
+  border-radius: 8px;
+  background-color: #FFFFFF;
+  transition: border-color 0.2s ease;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23333' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 35px;
+}
+
+.formGroup select:focus {
+  outline: none;
+  border-color: #F8CC1B;
+}
+
+/* Required and Optional labels */
+.required {
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+.optional {
+  color: #888888;
+  font-weight: 400;
+  font-size: 12px;
+}
+
+/* Disabled button styling */
+.btnSubmit:disabled {
+  background-color: #cccccc;
+  color: #666666;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.btnSubmit:disabled:hover {
+  background-color: #cccccc;
+  transform: none;
+  box-shadow: none;
+}

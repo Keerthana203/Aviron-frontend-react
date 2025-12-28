@@ -1,0 +1,118 @@
+.heroSection {
+  padding: 60px 0 80px;
+  background-color: #FFF7D7;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.heroContent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.heroTitle {
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+.heroTitle .highlight {
+  color: #F8CC1B;
+}
+
+.heroDescription {
+  font-size: 15px;
+  color: #555555;
+  margin-bottom: 30px;
+  line-height: 1.7;
+}
+
+.heroImage {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.heroImageWrapper {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 380px;
+  height: 380px;
+  background-color: #FFF7D7;
+}
+
+.studentImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  text-align: center;
+}
+
+.btnPrimary {
+  background-color: #F8CC1B;
+  color: #000000;
+}
+
+.btnPrimary:hover {
+  background-color: #e6bb17;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(248, 204, 27, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .heroContent {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+  
+  .heroTitle {
+    font-size: 32px;
+  }
+  
+  .heroImage {
+    justify-content: center;
+  }
+  
+  .heroImageWrapper {
+    width: 300px;
+    height: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroTitle {
+    font-size: 28px;
+  }
+  
+  .heroDescription {
+    font-size: 14px;
+  }
+  
+  .heroImageWrapper {
+    width: 280px;
+    height: 280px;
+  }
+}

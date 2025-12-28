@@ -1,0 +1,113 @@
+.featuresSection {
+  padding: 80px 0;
+  background-color: #F9FAFB;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.sectionTitle {
+  font-size: 28px;
+  font-weight: 700;
+  color: #000000;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.featuresContent {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.deerLogoWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+.deerLogoWrapper img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+.featuresList {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.featureItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 18px 20px;
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  border: 1px solid #E5E5E5;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.featureItem:hover {
+  border-color: #F8CC1B;
+  transform: translateX(5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.featureIcon {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.featureIcon img {
+  width: 24px;
+  height: 24px;
+}
+
+.featureText {
+  font-size: 14px;
+  color: #1A1A1A;
+  line-height: 1.5;
+}
+
+.featureText strong {
+  color: #000000;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .featuresContent {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .deerLogoWrapper {
+    max-width: 350px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sectionTitle {
+    font-size: 22px;
+  }
+  
+  .featureItem {
+    padding: 15px 18px;
+  }
+  
+  .featureText {
+    font-size: 13px;
+  }
+}
